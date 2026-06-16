@@ -1,0 +1,4 @@
+res://scripts/Main.gd
+res://scripts/data/GameContent.gd
+res://scripts/model/GameState.gd
+res://scripts/rules/EndingRules.gd

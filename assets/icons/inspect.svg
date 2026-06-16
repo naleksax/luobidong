@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <filter id="s"><feDropShadow dx="2" dy="3" stdDeviation="1.4" flood-color="#3b2b16" flood-opacity=".45"/></filter>
+  <g filter="url(#s)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="27" cy="27" r="15" fill="#f7f1df" stroke="#6a5430" stroke-width="5"/>
+    <path d="M39 39 L54 54" stroke="#6a5430" stroke-width="7"/>
+    <path d="M20 25 C23 19 31 18 35 23" stroke="#ffffff" stroke-width="3" opacity=".9"/>
+  </g>
+</svg>
